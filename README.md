@@ -1,6 +1,6 @@
 **English** · [Português](README.pt.md) · [Español](README.es.md)
 
-Infrastructure Analyst at [Pontotel](https://www.pontotel.com.br/). Licensed radio amateur, [PU3IAR](https://id.qsl.br/op/PU3IAR). Brazil.
+Infrastructure Analyst at [Pontotel](https://www.pontotel.com.br/). Licensed radio amateur, [PY3KX](https://id.qsl.br/op/PY3KX). Brazil.
 
 [isaklab.com](https://isaklab.com) · [LinkedIn](https://www.linkedin.com/in/isakruas/) · [Email](mailto:isakruas@gmail.com) · [GitHub Sponsors](https://github.com/sponsors/isakruas)
 
@@ -26,7 +26,7 @@ Elliptic-curve cryptography implemented across Python, JavaScript, and Go, with 
 
 ### Radio and signal processing
 
-Amateur-radio (`PU3IAR`) digital modes, modems, and SDR tooling.
+Amateur-radio (`PY3KX`) digital modes, modems, and SDR tooling.
 
 | Project | Description |
 | :--- | :--- |

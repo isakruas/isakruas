@@ -1,6 +1,6 @@
 [English](README.md) · **Português** · [Español](README.es.md)
 
-Analista de Infraestrutura na [Pontotel](https://www.pontotel.com.br/). Radioamador licenciado, [PU3IAR](https://id.qsl.br/op/PU3IAR). Brasil.
+Analista de Infraestrutura na [Pontotel](https://www.pontotel.com.br/). Radioamador licenciado, [PY3KX](https://id.qsl.br/op/PY3KX). Brasil.
 
 [isaklab.com](https://isaklab.com) · [LinkedIn](https://www.linkedin.com/in/isakruas/) · [Email](mailto:isakruas@gmail.com) · [GitHub Sponsors](https://github.com/sponsors/isakruas)
 
@@ -26,7 +26,7 @@ Criptografia de curvas elípticas implementada em Python, JavaScript e Go, com u
 
 ### Rádio e processamento de sinais
 
-Modos digitais de radioamadorismo (`PU3IAR`), modems e ferramentas de SDR.
+Modos digitais de radioamadorismo (`PY3KX`), modems e ferramentas de SDR.
 
 | Projeto | Descrição |
 | :--- | :--- |
