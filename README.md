@@ -5,8 +5,7 @@ Infrastructure Analyst at [Pontotel](https://www.pontotel.com.br/). Licensed rad
 [isaklab.com](https://isaklab.com) · [LinkedIn](https://www.linkedin.com/in/isakruas/) · [Email](mailto:isakruas@gmail.com) · [GitHub Sponsors](https://github.com/sponsors/isakruas)
 
 PQSM Contact
-pqsm1:AddGBhBbpFIfROxyX5NhnOlgfk7WxcT9V0Chw0fnncRLAgEc6BFyZWxheS5ucm9sYWJzLmNvbQIc6BFyZWxheS5ucm9sYWJzLmNvbQ
-pqsm1:AmJPl5EzZ12SFnJ0mz_X92ZWi8Eu9y8eVZrs5rdXmyWJAgEc6BFyZWxheS5ucm9sYWJzLmNvbQIc6BFyZWxheS5ucm9sYWJzLmNvbQ
+pqsm1:AtMKuhqZB44anDUm0KZUkQAI3qtH5eBLh6LeZg1bIrbvAQEc6BFyZWxheS5ucm9sYWJzLmNvbQ
 
 I work on cloud infrastructure: Kubernetes and Helm, CI/CD pipelines, infrastructure as code with Terraform, database administration, and observability with Sentry, Prometheus, and Grafana.
 
